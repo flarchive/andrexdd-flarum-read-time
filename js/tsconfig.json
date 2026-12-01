@@ -1,0 +1,10 @@
+{
+    "extends": "flarum-tsconfig",
+    "include": [
+        "src/**/*.ts",
+        "src/**/*.tsx"
+    ],
+    "compilerOptions": {
+        "baseUrl": "./src"
+    }
+}
