@@ -1,0 +1,48 @@
+{
+    "name": "andrexdd/read-time",
+    "description": "Shows an estimated reading time for every discussion, calculated from its word count. No dependencies.",
+    "type": "flarum-extension",
+    "keywords": [
+        "read-time",
+        "reading-time",
+        "word-count",
+        "ux",
+        "discussion"
+    ],
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "andrexdd",
+            "homepage": "https://github.com/andrexdd"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/andrexdd/flarum-read-time/issues",
+        "source": "https://github.com/andrexdd/flarum-read-time"
+    },
+    "require": {
+        "php": "^8.2",
+        "flarum/core": "^2.0.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Andre\\ReadTime\\": "src/"
+        }
+    },
+    "extra": {
+        "branch-alias": {
+            "dev-main": "1.x-dev"
+        },
+        "flarum-extension": {
+            "title": "Read Time",
+            "category": "feature",
+            "icon": {
+                "name": "far fa-clock",
+                "backgroundColor": "#2C7A4B",
+                "color": "#fff"
+            }
+        }
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true
+}
