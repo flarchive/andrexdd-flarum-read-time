@@ -2,13 +2,15 @@
 
 > **Read-only archive of released versions of andrexdd/read-time.** Not for installation: use [Packagist](https://packagist.org/packages/andrexdd/read-time) or the [upstream repository](https://github.com/andrexdd/flarum-read-time).
 
-**0** versions archived · Latest: [`v1.0.2`](https://github.com/flarchive/andrexdd-flarum-read-time/tree/archive/v1.0.2) · License: `MIT` · Flarum: `^2.0.0`
+**3** versions archived · Latest: [`v1.0.2`](https://github.com/flarchive/andrexdd-flarum-read-time/tree/archive/v1.0.2) · License: `MIT` · Flarum: `^2.0.0`
 
 ## Archived Versions
 
 | Version | Released | Flarum | Source |
 |---|---|---|---|
-| — | — | — | — |
+| `v1.0.0` | 2026-12-01 | `^2.0.0` | [Browse](https://github.com/flarchive/andrexdd-flarum-read-time/tree/archive/v1.0.0) |
+| `v1.0.1` | 2026-12-01 | `^2.0.0` | [Browse](https://github.com/flarchive/andrexdd-flarum-read-time/tree/archive/v1.0.1) |
+| `v1.0.2` | 2026-12-01 | `^2.0.0` | [Browse](https://github.com/flarchive/andrexdd-flarum-read-time/tree/archive/v1.0.2) |
 
 Catalog entry: [packages/andrexdd-flarum-read-time.json](https://github.com/flarchive/archive-index/blob/main/packages/andrexdd-flarum-read-time.json)
 
